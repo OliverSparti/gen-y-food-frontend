@@ -1,0 +1,86 @@
+{
+  "pages": [
+    {
+      "slug": "/",
+      "name": "Home",
+      "kind": "page",
+      "template_slug": "fnb-home",
+      "meta_title": "Home",
+      "seo_index": true,
+      "status": "published"
+    },
+    {
+      "slug": "/store",
+      "name": "Shop",
+      "kind": "page",
+      "template_slug": "fnb-shop",
+      "meta_title": "Shop",
+      "seo_index": true,
+      "status": "published"
+    },
+    {
+      "slug": "/products/:slug",
+      "name": "Product Detail",
+      "kind": "page",
+      "template_slug": "fnb-product-detail",
+      "meta_title": null,
+      "seo_index": true,
+      "status": "published"
+    },
+    {
+      "slug": "/collections/:slug",
+      "name": "Collection",
+      "kind": "page",
+      "template_slug": "fnb-collection",
+      "meta_title": null,
+      "seo_index": true,
+      "status": "published"
+    },
+    {
+      "slug": "/cart",
+      "name": "Cart",
+      "kind": "page",
+      "template_slug": "fnb-cart",
+      "meta_title": "Cart",
+      "seo_index": false,
+      "status": "published"
+    },
+    {
+      "slug": "/checkout",
+      "name": "Checkout",
+      "kind": "page",
+      "template_slug": "fnb-checkout",
+      "meta_title": "Checkout",
+      "seo_index": false,
+      "status": "published"
+    },
+    {
+      "slug": "/order-confirmed",
+      "name": "Order Confirmed",
+      "kind": "page",
+      "template_slug": "fnb-order-confirmed",
+      "meta_title": "Order Confirmed",
+      "seo_index": false,
+      "status": "published"
+    },
+    {
+      "slug": "/about",
+      "name": "About",
+      "kind": "page",
+      "template_slug": "fnb-about",
+      "meta_title": "About",
+      "seo_index": true,
+      "status": "published"
+    },
+    {
+      "slug": "/terms",
+      "name": "Terms & Conditions",
+      "kind": "legal",
+      "template_slug": "fnb-terms",
+      "meta_title": "Terms & Conditions | Gen Y Food",
+      "meta_description": "Terms governing use of genyfood.com, including website design and the Sparti platform.",
+      "seo_index": true,
+      "status": "published"
+    }
+  ]
+}

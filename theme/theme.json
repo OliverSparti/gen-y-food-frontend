@@ -1,0 +1,19 @@
+{
+  "slug": "gen-y-food",
+  "name": "FnB Store",
+  "brand": null,
+  "description": "Food & beverage e-commerce theme — bilingual (TH/EN), token-driven storefront for shops, sets, and ready meals. Hero with floating stat cards, category bento, live product grid, delivery teaser, and a fully-wired Sparti Store checkout. Model A.",
+  "version": "1.0.0",
+  "category": "ecommerce",
+  "tags": [
+    "fnb",
+    "food",
+    "restaurant",
+    "ecommerce",
+    "bilingual"
+  ],
+  "design_system": "shadcn",
+  "is_ecommerce": true,
+  "default_currency": "THB",
+  "demo_url": "/theme/gen-y-food"
+}
