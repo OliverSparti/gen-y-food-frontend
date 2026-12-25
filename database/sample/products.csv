@@ -1,0 +1,4 @@
+product_id,handle,title,description,status,thumbnail,weight,created_at,updated_at,product_metadata,categories,variant_id,variant_title,sku,barcode,manage_inventory,variant_metadata,prices
+prod_1,salmon-slice,"Salmon slice 8 g x20, ""sushi"" cut","Line one
+line two",published,https://example.com/a.webp,,2026-06-01 08:00:00+00,2026-06-02 08:00:00+00,"{""code"":""0142"",""case_qty"":20}",SALMON / ปลาแซลมอน,variant_1,Default,0142,,false,"{""quantity_bundles"":[{""id"":""qb1"",""qty"":20,""pricing"":{""mode"":""fixed"",""amount"":2800}}]}",thb 150
+prod_2,tuna-block,Tuna block,,draft,,,,,,,variant_2,Default,0200,,true,,thb 1250.50

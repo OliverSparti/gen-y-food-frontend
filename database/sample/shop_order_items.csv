@@ -1,0 +1,4 @@
+display_id,order_created_at,order_status,title,product_title,variant_title,variant_sku,product_handle,product_id,variant_id,quantity,unit_price,line_total,currency_code,metadata
+59,2026-07-08 10:00:00+00,completed,Salmon slice — x20,Salmon slice,Default,0142,salmon-slice,prod_1,variant_1,1,2800,2800,thb,"{""pack"":{""qty"":20},""units"":20}"
+59,,,Tuna block,,,,,prod_2,variant_2,2,100,200,thb,
+60,,,Salmon slice,,,,,prod_1,variant_1,1,150,150,thb,

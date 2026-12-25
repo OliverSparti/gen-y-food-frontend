@@ -1,0 +1,2 @@
+email,first_name,last_name,company,phone,city,postal_code,orders,first_order_at,last_order_at
+Buyer@Example.com,Somchai,Test,,0800000000,Bangkok,10110,2,2026-07-01 03:00:00+00,2026-07-08 03:00:00+00
